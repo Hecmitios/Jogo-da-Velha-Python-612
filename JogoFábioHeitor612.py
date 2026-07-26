@@ -69,5 +69,6 @@ while i<=9: #repetição do jogo
 	if velhaa==True:  #velha
 		print(Fore.YELLOW + "Deu velha :/" + Style.RESET_ALL)
 	if velhaa==True or cond_vito==True or cond_vitx==True: break
+	input()
 	i+=1
 	
